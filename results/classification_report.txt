@@ -1,0 +1,13 @@
+Overall Accuracy: 95.39%
+
+                    precision    recall  f1-score   support
+
+collapsed_building     0.9429    0.9612    0.9519       103
+              fire     0.9904    0.9810    0.9856       105
+           flooded     0.9717    0.9717    0.9717       106
+         no_damage     0.9346    0.9091    0.9217       110
+  traffic_incident     0.9293    0.9485    0.9388        97
+
+          accuracy                         0.9539       521
+         macro avg     0.9538    0.9543    0.9539       521
+      weighted avg     0.9540    0.9539    0.9539       521
